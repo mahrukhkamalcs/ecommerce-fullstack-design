@@ -1,0 +1,34 @@
+body{
+  background:#f7fafc;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+a{
+  text-decoration:none;
+}
+
+.card{
+  border:none;
+}
+
+.card:hover{
+  transform:translateY(-3px);
+  transition:0.3s;
+}
+
+.navbar{
+  padding:15px;
+}
+
+footer{
+  border-top:1px solid #ddd;
+}
+
+.list-group-item:hover{
+  background:#f1f5f9;
+  cursor:pointer;
+}
+
+.btn-primary{
+  background:#0d6efd;
+}
